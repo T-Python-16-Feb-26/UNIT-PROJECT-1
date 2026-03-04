@@ -1,0 +1,8 @@
+
+
+class player():
+    def __init__(self, name, genre):
+        self.name = name
+        self.gold = 3
+        self.genre = genre
+        self.inventory = []

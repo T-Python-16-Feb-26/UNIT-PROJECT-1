@@ -1,0 +1,65 @@
+this is just my coding journal to keep taps on what i was doing and my prograss with the project
+
+======================================================================== 03/03 tuesday
+__________the idea of the game__________
+
+the player start with entering his name then 4 genre of of questions like 
+"history, math, entertainment, famous people " 
+    after that we show the player a small interdiction for the game 
+    and the story tells of a monster that attacked the castle and of the king putting a reword 
+    for its head and you the player took the task of slaying the monster, 
+        you start with 3 gold and a choice to enter the market of starting the journey, 
+            if he goes to the market he gets to buy one item out of three or save his gold for later, 
+        after that he has to start the journey where his first stop would be at :
+        a swamp or a cave or a forest (the program will pick random for every run one of those)
+        where he has a choice to enter or skip, 
+            if enter he will face a monster (a question from one of the three genres he choose at the start ) if answer correct he gets gold and move to the next crossroads,
+                where he will have a choice to meet the shop keeper and buy more items, 
+        this cycle will repeat 3 times then he will face the final monster where he will have to answer 3 question correctly every correct answer will raise the chance of killing the monster and winning the game, 
+            here the questions will be from all the genres and he will have to use all the items he can to win
+
+
+__________core design pattern__________
+
+Game Engine
+Player
+Question System
+Item System
+Map / Path System
+Shop System
+Combat System
+
+---folder structure
+
+    trivia_roguelike/
+    │
+    ├── main.py
+    ├── game/
+    │   ├── engine.py
+    │   ├── player.py
+    │   ├── world.py
+    │   ├── combat.py
+    │   ├── shop.py
+    │   ├── items.py
+    │   └── questions.py
+    │
+    ├── data/
+    │   ├── questions.json
+    │   ├── items.json
+    │   └── monsters.json
+
+
+======================================================================== 03/04 wednesday
+
+main.py
+    only has the game class called then executed
+
+game.py
+    class game init with player(name,gold,game state,map)
+    methods:
+        start method printing the welcome then calling the charecter creator method
+        charecter creator method askes for name then call for selected genre method
+        selected genre method list all genre from "reusables file" then takes user input
+since im using a lot a files and there is information i need to reuse over and over again i will make a file called "reusables_things" that contain them so i can call them from anywhere (no idea how would that work tbh)
+        i made the player file host those 2 values the name and genre
+        the market method call the shop class which load the items from the items class that load it from the json in the data folder

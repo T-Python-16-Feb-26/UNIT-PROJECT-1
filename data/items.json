@@ -1,0 +1,25 @@
+{
+  "items": [
+   
+    {
+      "id": 1,
+      "name": "Scroll of Wisdom",
+      "description": "Remove one wrong answer",
+      "price": 1,
+      "effect": {
+        "type": "remove_option",
+        "value": 1
+      }
+    },
+    {
+      "id": 2,
+      "name": "Golden Coin",
+      "description": "Gain 2 extra gold instantly",
+      "price": 1,
+      "effect": {
+        "type": "gold",
+        "value": 2
+      }
+    }
+  ]
+}
