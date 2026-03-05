@@ -1,0 +1,26 @@
+{
+  "swamp": [
+    {"name": "Swamp Beast", "flavor": "A massive reptilian creature rises from the murky depths, its eyes glowing a sickly yellow."},
+    {"name": "Bog Troll", "flavor": "The stench of rot fills the air as a hulking troll lumbers out of the mire, dragging a rotting club."},
+    {"name": "Venomfang", "flavor": "A serpent the size of a horse coils before you, its fangs dripping with luminescent poison."},
+    {"name": "Murk Lurker", "flavor": "Something pulls itself from the dark water — a tentacled horror that has never seen sunlight."}
+  ],
+  "cave": [
+    {"name": "Cave Ogre", "flavor": "The tunnel shakes with each footstep. A massive ogre stoops to fit through the passage, its beady eyes locking onto you."},
+    {"name": "Stone Golem", "flavor": "Rocks scrape against each other as an ancient golem assembles itself from the cave walls before your eyes."},
+    {"name": "Shadow Drake", "flavor": "You hear wings before you see it. A young dragon built of living shadow snarls and spreads its dark wings."},
+    {"name": "Tunnel Wyrm", "flavor": "The ground beneath you trembles — then erupts as a colossal worm bursts through, its maw lined with teeth like swords."}
+  ],
+  "forest": [
+    {"name": "Forest Witch", "flavor": "An old woman steps from behind a gnarled oak, her smile too wide, her eyes too bright. She cackles and raises her staff."},
+    {"name": "Timber Wolf Pack", "flavor": "From the shadows between the trees, glowing eyes appear — one pair, then ten, then twenty. The wolves circle."},
+    {"name": "Ancient Treant", "flavor": "What you thought was a tree suddenly moves. Bark splits into a furious face. The ancient Treant has awoken."},
+    {"name": "Thornback", "flavor": "A creature like a giant boar but covered in razor-sharp thorns charges from the undergrowth, shaking the earth."}
+  ],
+  "boss": [
+    {"name": "Malachar the Unbound", "flavor": "The creature that destroyed your kingdom stands before you. Ancient, enormous, and hungry."},
+    {"name": "The Dread Sovereign", "flavor": "A monster of impossible size, wearing the ruins of the castle as armor. It has waited for a challenger."},
+    {"name": "Vexor the Eternal", "flavor": "Born from nightmare and fed on fear, Vexor has terrorized a thousand kingdoms before yours."},
+    {"name": "The Crimson Horror", "flavor": "No one who has looked upon its true form has lived to describe it. Now it is your turn."}
+  ]
+}

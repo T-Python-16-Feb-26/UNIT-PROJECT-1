@@ -1,3 +1,5 @@
+from .reusable_things import *
+
 from .items import Items
 
 class shop():
@@ -25,5 +27,13 @@ class shop():
             print(f"{items[buy_choice]['name']} had been added to your inventory")
         else:
             print("you dont have enough gold to buy this item")
+
+        #this is just for testing if items is containd in inventory
+        #nvm i like how it looks so im keeping it ^^
+        print(f"your gold: {player.gold}")
+        print("your inventory: ")
+        for i,item in enumerate(player.inventory):
+            print(f"{i+1} - {item['name']} - {item['description']}")
+        peuse()
 
     

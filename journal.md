@@ -63,3 +63,8 @@ game.py
 since im using a lot a files and there is information i need to reuse over and over again i will make a file called "reusables_things" that contain them so i can call them from anywhere (no idea how would that work tbh)
         i made the player file host those 2 values the name and genre
         the market method call the shop class which load the items from the items class that load it from the json in the data folder
+
+======================================================================== 03/04 wednesday
+added the world file where it will load a random location then a random monster from the json file
+        a method in the logic that calls the random location then a random monster and store it for later use
+add the location.json that stores the locations and the monsters inside these locations

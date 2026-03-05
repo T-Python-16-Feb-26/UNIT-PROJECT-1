@@ -20,6 +20,16 @@
         "type": "gold",
         "value": 2
       }
+    },
+    {
+      "id": 3,
+      "name": "Luck Charm",
+      "description": "Double the question reward",
+      "price": 3,
+      "effect": {
+        "type": "gold",
+        "value": 2
+      }
     }
   ]
 }

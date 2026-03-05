@@ -6,3 +6,4 @@ class player():
         self.gold = 3
         self.genre = genre
         self.inventory = []
+        self.question_round = 0
