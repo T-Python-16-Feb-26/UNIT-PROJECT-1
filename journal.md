@@ -68,3 +68,9 @@ since im using a lot a files and there is information i need to reuse over and o
 added the world file where it will load a random location then a random monster from the json file
         a method in the logic that calls the random location then a random monster and store it for later use
 add the location.json that stores the locations and the monsters inside these locations
+======================================================================== 03/04 wednesday
+changes on the logic file and the questions_loop method, added player choices like the choice to take the question or not and also the market method called right after to goive the player the ability to spend the money the won after the question
+added a json file with the questions and now i will start working on the questions filter (gonnna be the hardest part of the code T-T)
+added the get random question metthod in the question file then called it on the logic file 
+need to work on the users answering the questions and how it works with other player attrebutes
+

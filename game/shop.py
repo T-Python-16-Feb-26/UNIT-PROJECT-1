@@ -2,7 +2,7 @@ from .reusable_things import *
 
 from .items import Items
 
-class shop():
+class Shop():
     def __init__(self):
         self.items = Items()
 
@@ -16,7 +16,7 @@ class shop():
             print(f"{i} - {item['name']} - {item['description']} - price: {item['price']} gold")
 
         buy_choice = input("please select an item to buy (1-3) or 0 to exit the shop: ")
-        if buy_choice == 0:
+        if buy_choice == "0":
             print("exiting the shop")
             return
         

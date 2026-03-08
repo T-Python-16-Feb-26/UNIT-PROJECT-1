@@ -1,10 +1,13 @@
 import os
 
-QUESTION_GENRE = {
-    "general": "general",
-    "history": "History",
-    "math": "Math"
-}
+QUESTION_GENRE = [
+    "history",
+    "math",
+    "entertainment",
+    "famous people",
+    "science",
+    "geography"
+]
 
 
 def clear_screen():

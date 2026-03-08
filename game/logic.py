@@ -1,13 +1,14 @@
 from .reusable_things import *
-from .player import player
-from .shop import shop
-from world import *
+from .player import Player
+from .shop import Shop
+from .world import *
+from .question import *
 
 class Game():
     def __init__(self):
         self.player = None
         self.game_over = False
-        self.map = None
+        self.world = None
 
 # game start
     def start(self):
@@ -19,7 +20,7 @@ class Game():
         self.market()
         self.questions_loop()
         
-
+# creating a character with a name and saving the genre
     def character_creation(self):
         clear_screen()
 
@@ -27,7 +28,7 @@ class Game():
 
         genre = self.genre_select()
 
-        self.player = player(name, genre)
+        self.player = Player(name, genre)
 
 
     def genre_select(self):
@@ -35,36 +36,93 @@ class Game():
 
         for i, genre in enumerate(QUESTION_GENRE):
                 print(f" {i+1}- {genre}")
-
+        #this here keep asking the user to choose a genre by number
         while True:
 
-            genre_choice = input("pleae select a genre: ")
-            if genre_choice in QUESTION_GENRE:
-                print(f"you have selected {genre_choice}")
-                break
-            
+            genre_choice = input("pleae select a genre using it number: ")
+            if genre_choice.isdigit():
+                genre_index = int(genre_choice) - 1
+
+                if genre_index >= 0 and genre_index < len(QUESTION_GENRE):
+                    genre_selected = QUESTION_GENRE[genre_index]
+                    print(f"you have selected {genre_selected}")
+                    return genre_selected
+                
+                else:
+                    print("invalid choice, please try again")
             else:
-                print("invalid choice, please try again")
+                print("please enter a number")
 
 # starting market
     def market(self):
         clear_screen()
         print(f"you have {self.player.gold} gold")
-        shop().start_shop(self.player)
+        # this asks the user to choose if they want to shop for items or no
+        while True:
+            enter_shop =input("would you like to go inside the shop? (y/n)")
+            if enter_shop.lower() == "y":
+                Shop().start_shop(self.player)
+                break
+            elif enter_shop.lower() == "n":
+                print("you walk away")
+                break
+            else :
+                print("invalid input, please enter y or n")
+            
        
 # starting the loop (goes 3 times in a row)
     def questions_loop(self):
-        while self.question_round <= 3:
+        self.world = World(self.player)
+        while self.player.question_round <= 3:
             clear_screen()
-            location = self.random_location()
-            monster = self.random_monster()
+            location = self.world.random_location()
+            monster = self.world.random_monster()
+
+
+            # this is to ask the user choice to skip the question and the reward 
+            # or take the question 
+            print(f"on your way you see a {location}, the risk of going in might outwaight the reword")
+            while True:
+                skip_location = input("do you got in or try to find another way around (y/n)")
+                if skip_location.lower() == "y":
+                    print(f"you enter a {location}")
+                    peuse()
+                    print(f"{monster["flavor"]}")
+                    print(f"a {monster["name"]} appears!!")
+                    
+                    peuse()
+
+                    #here is the call for the question
+                    question = Question().get_question(self.player)
+
+                    print(question)
+                    peuse()
 
 
 
 
+                    break
 
 
-            self.question_round += 1
+
+                elif skip_location.lower() == "n":
+                    print(f"after some time you found a way around the {location}")
+                    break
+                else:
+                    print("invalid input, please enter y or n")
+
+            print("on the crossroad you found a shop")
+            self.market()
+
+
+            
+
+
+            
+
+
+            self.player.question_round += 1
+
         
         
 

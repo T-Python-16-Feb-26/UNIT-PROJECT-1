@@ -10,6 +10,9 @@ class World:
 # this gives a random location from the json
     def random_location(self):
         self.locations = random.choice(list(self.data.keys()))
+        if self.locations == "boss":
+            return self.random_location()
+        
         return self.locations
 # this gives a random monster from the location that has been taken before
     def random_monster(self):

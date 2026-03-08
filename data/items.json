@@ -30,6 +30,17 @@
         "type": "gold",
         "value": 2
       }
+    },
+    {
+    "id": "4",
+    "name": "Oracle's Whisper",
+    "description": "Reveals a cryptic hint about the answer",
+    "price": 2,
+    "effect": {
+      "type": "give_hint",
+      "value": 1
+    }
+    
     }
   ]
 }
