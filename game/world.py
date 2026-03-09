@@ -19,3 +19,8 @@ class World:
         self.monster = random.choice(self.data[self.locations])
         return self.monster
     
+    # this gives a random boss from the json
+    def random_boss(self):
+        self.boss = random.choice(self.data["boss"])
+        return self.boss
+    

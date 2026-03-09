@@ -81,3 +81,6 @@ boss fight
 endings
 make it all look good 
     done with the question loop and items and eveything else now all i need to make is the boss fight-endings-work a bit on the style
+for the boss fight i want to reuse the function in fight but i already put there if the user has the correct answer it adds gold, which is not that useful in the boss fight since we wont visit the shop again
+insted i will replace the money modifire with a value stored in player, if it increased it will add gold in the mid-game
+if it increased in the boss fight it will add to the ending modifire

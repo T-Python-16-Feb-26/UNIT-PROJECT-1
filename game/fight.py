@@ -5,7 +5,7 @@ from .reusable_things import *
 class Fight:
     def __init__(self, player):
         self.player = player
-
+    # this diplay the question to the user
     def question_display(self, question):
         # this prints the answers
         print(f"{question['question']}")
@@ -42,8 +42,8 @@ class Fight:
                 if player_answer == question["answer"]:
                     
                     print("Your answer is correct!")
-                    print("Your gain 2 gold")
-                    self.player.gold += 2
+                    self.player.win_score += 1
+                    
                 else:
                     print(f'Wrong answer. The correct answer is {question["answer"]}')
                 

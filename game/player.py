@@ -8,3 +8,4 @@ class Player():
         self.inventory = []
         self.question_round = 0
         self.question_list = []
+        self.win_score = 0

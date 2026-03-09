@@ -1,8 +1,6 @@
 import random
 import json
 
-
-
 class Question():
     def __init__(self):
         with open("data/question.json", "r", encoding = "UTF-8") as f:

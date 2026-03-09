@@ -20,6 +20,7 @@ class Game():
         self.character_creation()
         self.market()
         self.questions_loop()
+        self.boss_fight()
         
 # creating a character with a name and saving the genre
     def character_creation(self):
@@ -74,6 +75,9 @@ class Game():
 # starting the loop (goes 3 times in a row)
     def questions_loop(self):
         self.world = World(self.player)
+        ########## this is for debug 
+        self.player.question_round += 3
+        ###########
         while self.player.question_round < 3:
             clear_screen()
             location = self.world.random_location()
@@ -92,7 +96,11 @@ class Game():
                     print(f"a {monster["name"]} appears!!")
                     print("to defeat the monster you have to answer his question")
                     peuse()
+                    current_win_score = self.player.win_score
                     Fight(self.player).start()
+                    if current_win_score < self.player.win_score:
+                        print("You gain 2 gold!")
+                        self.player.gold += 2
                     peuse()
 
                     clear_screen()
@@ -109,6 +117,29 @@ class Game():
             self.market()
 
             self.player.question_round += 1
+
+
+    # this is the function for the boss fight
+    def boss_fight(self):
+        clear_screen()
+        boss = self.world.random_boss()
+        print("at the end of your quest you arrive at the castle of the fiend you must destroy")
+        print("entring the castle you see it before you")
+        print(boss["name"])
+        print(boss["flavor"])
+        print("you must answer three questions, the number of correct answers will count to the your ending")
+        peuse()
+        clear_screen()
+
+        #this diplays the question of the boss 3 times in a row
+        for i in range(3):
+            Fight(self.player).start()
+            i += 1
+
+            
+        peuse()
+        
+        
 
         
         
