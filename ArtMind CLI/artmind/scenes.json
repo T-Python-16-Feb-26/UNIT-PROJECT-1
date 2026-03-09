@@ -1,0 +1,64 @@
+{
+  "subjects": [
+    "a girl",
+    "a boy",
+    "a man",
+    "a woman",
+    "a baby girl",
+    "a baby boy",
+    "an old man",
+    "an old woman",
+    "an animal",
+    "a bird"
+  ],
+
+  "locations": [
+    "a rainy window",
+    "a quiet room",
+    "a dark forest",
+    "a sunset beach",
+    "an old street",
+    "a school",
+    "a desert",
+    "a coffee shop"
+  ],
+
+  "elements": [
+    "a candle",
+    "a cat",
+    "an open book",
+    "a broken mirror",
+    "a sofa ",
+    "a bed"
+
+  ],
+
+  "lighting_type": [
+    "soft light",
+    "dramatic light",
+    "warm light",
+    "cold light",
+    "strong light",
+    "weak light"
+  ],
+
+  "lighting_angle": [
+    "right side lighting",
+    "left side lighting",
+    "top lighting",
+    "back lighting",
+    "front light"
+  ],
+
+  "emotion": [
+    "a peaceful mood",
+    "a mysterious atmosphere",
+    "a lonely feeling",
+    "a hopeful vibe",
+    "a happy feeling",
+    "a mysterious feeling",
+    "a sad feeling",
+    "calm feeling",
+    "angry feeling"
+  ]
+}

@@ -1,0 +1,16 @@
+
+
+{
+    "beginner" :{
+        "min_sessions" :0,
+        "min_average_rating": 0
+    },
+    "intermediate " :{
+         "min_sessions" :5,
+        "min_average_rating": 7
+    },
+    "advanced":{
+          "min_sessions" :15,
+        "min_average_rating": 8
+    }
+}

@@ -1,0 +1,277 @@
+{
+    "users": [
+        {
+            "username": "sadeem",
+            "password": "1234",
+            "security_answer": "blue",
+            "role": "user",
+            "level": "advanced",
+            "points": 120,
+            "membership": "Silver",
+            "mood_history": [
+                "happy",
+                "sad",
+                "happy",
+                "happy",
+                "happy",
+                "mysterious",
+                "sad",
+                "sad",
+                "normal"
+            ],
+            "sessions": [
+                {
+                    "date": "2026-03-08 20:16:35.250881",
+                    "idea": "Draw a baby girl in an old street next to a sofa ",
+                    "lighting_score": 1,
+                    "proportion_score": 2,
+                    "satisfaction": 3,
+                    "duration": 1
+                },
+                {
+                    "date": "2026-03-08 20:41:06.181772",
+                    "idea": "Draw an old man in an old street next to a candle",
+                    "lighting_score": 1,
+                    "proportion_score": 2,
+                    "satisfaction": 3,
+                    "duration": 1
+                },
+                {
+                    "date": "2026-03-08 20:57:42.414338",
+                    "idea": "Draw a baby girl in a school next to an open book",
+                    "lighting_score": 2,
+                    "proportion_score": 2,
+                    "satisfaction": 3,
+                    "duration": 1
+                },
+                {
+                    "date": "2026-03-08 20:59:45.248460",
+                    "idea": "Draw a baby girl in an old street next to a broken mirror",
+                    "lighting_score": 1,
+                    "proportion_score": 1,
+                    "satisfaction": 0,
+                    "duration": 1
+                },
+                {
+                    "date": "2026-03-08 21:01:30.393467",
+                    "idea": "Draw an animal in a quiet room next to a bed",
+                    "lighting_score": 1,
+                    "proportion_score": 1,
+                    "satisfaction": 0,
+                    "duration": 1
+                },
+                {
+                    "date": "2026-03-08 21:03:08.027689",
+                    "idea": "Draw a baby boy in a coffee shop next to a broken mirror",
+                    "lighting_score": 11,
+                    "proportion_score": 11,
+                    "satisfaction": 11,
+                    "duration": 1
+                },
+                {
+                    "date": "2026-03-08 21:34:45.923474",
+                    "idea": "Draw an old woman in a coffee shop next to a cat",
+                    "lighting_score": 11,
+                    "proportion_score": 11,
+                    "satisfaction": 11,
+                    "duration": 1
+                },
+                {
+                    "date": "2026-03-09 09:50:35.178341",
+                    "idea": "Draw a baby girl in a desert next to an open book",
+                    "lighting_score": 2,
+                    "proportion_score": 1,
+                    "satisfaction": 0,
+                    "duration": 1
+                },
+                {
+                    "date": "2026-03-09 09:55:24.013734",
+                    "idea": "Draw a man in a quiet room next to a broken mirror",
+                    "lighting_score": 1,
+                    "proportion_score": 1,
+                    "satisfaction": 1,
+                    "duration": 1
+                },
+                {
+                    "date": "2026-03-09 10:04:58.917256",
+                    "idea": "Draw a woman in a school next to a bed",
+                    "lighting_score": 10,
+                    "proportion_score": 9,
+                    "satisfaction": 8,
+                    "duration": 1
+                },
+                {
+                    "date": "2026-03-09 10:24:38.376884",
+                    "idea": "Draw an old woman in a quiet room next to a broken mirror",
+                    "lighting_score": 1,
+                    "proportion_score": 1,
+                    "satisfaction": 1,
+                    "duration": 1
+                },
+                {
+                    "date": "2026-03-09 10:27:10.776770",
+                    "idea": "Draw a baby girl in a school next to a broken mirror",
+                    "lighting_score": 1,
+                    "proportion_score": 1,
+                    "satisfaction": 1,
+                    "duration": 1
+                },
+                {
+                    "date": "2026-03-09 10:39:34.845522",
+                    "idea": "Draw a boy in a school next to a cat",
+                    "lighting_score": 1,
+                    "proportion_score": 1,
+                    "satisfaction": 1,
+                    "duration": 1
+                },
+                {
+                    "date": "2026-03-09 11:00:24.773062",
+                    "idea": "Draw an old woman in a desert next to a cat",
+                    "lighting_score": 2,
+                    "proportion_score": 2,
+                    "satisfaction": 2,
+                    "duration": 1
+                },
+                {
+                    "date": "2026-03-09 11:08:30.829770",
+                    "idea": "Draw a man in a desert next to a bed",
+                    "lighting_score": 1,
+                    "proportion_score": 1,
+                    "satisfaction": 1,
+                    "duration": 1
+                },
+                {
+                    "date": "2026-03-09 11:16:25.418606",
+                    "idea": "Draw a woman in a rainy window next to a sofa ",
+                    "lighting_score": 5,
+                    "proportion_score": 5,
+                    "satisfaction": 5,
+                    "duration": 1
+                },
+                {
+                    "date": "2026-03-09 11:17:16.609352",
+                    "idea": "Draw an old man in a school next to a broken mirror",
+                    "lighting_score": 1,
+                    "proportion_score": 1,
+                    "satisfaction": 1,
+                    "duration": 1
+                },
+                {
+                    "date": "2026-03-09 11:17:27.585748",
+                    "idea": "Draw a baby girl in a school next to a sofa ",
+                    "lighting_score": 1,
+                    "proportion_score": 1,
+                    "satisfaction": 1,
+                    "duration": 1
+                },
+                {
+                    "date": "2026-03-09 11:17:37.508789",
+                    "idea": "Draw a girl in a school next to a candle",
+                    "lighting_score": 1,
+                    "proportion_score": 1,
+                    "satisfaction": 1,
+                    "duration": 1
+                },
+                {
+                    "date": "2026-03-09 11:21:34.306248",
+                    "idea": "Draw a woman in a dark forest next to a cat",
+                    "lighting_score": 1,
+                    "proportion_score": 1,
+                    "satisfaction": 1,
+                    "duration": 1
+                },
+                {
+                    "date": "2026-03-09 11:24:24.232012",
+                    "idea": "Draw a bird in an old street next to a cat",
+                    "lighting_score": 1,
+                    "proportion_score": 1,
+                    "satisfaction": 1,
+                    "duration": 1
+                },
+                {
+                    "date": "2026-03-09 11:27:19.989596",
+                    "idea": "Draw a woman in an old street next to a cat",
+                    "lighting_score": 1,
+                    "proportion_score": 1,
+                    "satisfaction": 1,
+                    "duration": 1
+                },
+                {
+                    "date": "2026-03-09 11:29:27.918104",
+                    "idea": "Draw a boy in a sunset beach next to a cat",
+                    "lighting_score": 1,
+                    "proportion_score": 1,
+                    "satisfaction": 1,
+                    "duration": 1
+                },
+                {
+                    "date": "2026-03-09 19:01:46.785854",
+                    "idea": "Draw an animal in an old street next to a cat",
+                    "lighting_score": 1,
+                    "proportion_score": 1,
+                    "satisfaction": 1,
+                    "duration": 1
+                },
+                {
+                    "date": "2026-03-09 19:39:56.663424",
+                    "idea": "Draw an animal in a dark forest next to a broken mirror",
+                    "lighting_score": 1,
+                    "proportion_score": 1,
+                    "satisfaction": 1,
+                    "duration": 1
+                },
+                {
+                    "date": "2026-03-09 19:48:40.849500",
+                    "idea": "Draw an old man in a school next to a cat",
+                    "lighting_score": 2,
+                    "proportion_score": 2,
+                    "satisfaction": 2,
+                    "duration": 1
+                },
+                {
+                    "date": "2026-03-09 20:24:06.367702",
+                    "idea": "Draw a man in a sunset beach next to a bed",
+                    "lighting_score": 1,
+                    "proportion_score": 1,
+                    "satisfaction": 1,
+                    "duration": 1
+                },
+                {
+                    "date": "2026-03-09 20:33:03.471082",
+                    "idea": "Draw a girl in a dark forest next to a bed",
+                    "lighting_score": 1,
+                    "proportion_score": 1,
+                    "satisfaction": 1,
+                    "duration": 1
+                }
+            ]
+        },
+        {
+            "username": "sa",
+            "password": "12",
+            "security_answer": "yellow",
+            "role": "user",
+            "level": "intermediate",
+            "points": 0,
+            "mood_history": [],
+            "sessions": [
+                {
+                    "date": "2026-03-08 19:08:36.235074",
+                    "idea": "Draw a man in a school next to an open book",
+                    "lighting_score": 10,
+                    "proportion_score": 10,
+                    "satisfaction": 2,
+                    "duration": 1
+                },
+                {
+                    "date": "2026-03-08 19:10:08.096778",
+                    "idea": "Draw a man in an old street next to a sofa ",
+                    "lighting_score": 10,
+                    "proportion_score": 2,
+                    "satisfaction": 5,
+                    "duration": 1
+                }
+            ]
+        }
+    ]
+}

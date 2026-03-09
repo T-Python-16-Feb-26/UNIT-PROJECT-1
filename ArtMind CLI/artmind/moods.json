@@ -1,0 +1,9 @@
+{
+   "happy" : ["Yellow", "Orange", "Light Blue"],
+   "sad" : ["Sky blue", "Soft Purple", "Pastal Green"],
+   "depressed" : ["Soft Blue", "Lavender", "Mint Green"],
+    "optimistic" : ["Bright Yellow", "Coral", "Turquoise"],
+    "normal" : ["Green", "Blue", "Beige"],
+    "mysterious" : ["Deep purple", "Dark Blue", "Black"]
+
+}
