@@ -89,19 +89,48 @@ class Game():
                     peuse()
                     print(f"{monster["flavor"]}")
                     print(f"a {monster["name"]} appears!!")
-                    
+                    print("to defeat the monster you have to answer his question")
                     peuse()
-
+                    
                     #here is the call for the question
                     question = Question().get_question(self.player)
 
-                    print(question)
-                    peuse()
+                    print(f"{question["question"]}")
+                    for i, answer in enumerate(question["choices"]):
+                        letter = chr(65 + i)
+                        print(f"{letter} - {answer}")
+
+                    while True:
+                        try:
+
+                            player_answer = input("choose the write answer (A-B-C-D), or I to access yout inventory")
+                            player_answer = player_answer.upper()
+                            
+                            if player_answer == question["answer"]:
+                                print("your answer is correct you")
+                                break
+                            if player_answer not in ["A","B","C","D","I"]:
+                                raise ValueError
+                            if player_answer == "I":
+                                if self.player.inventory:
+                                    for item in self.player.inventory:
+                                        print(f"{item["name"]} - {item["description"]}")
+                                else:
+                                    print("your inventory is empty")
+                            else:
+                                print(f"wrong answer the right answer is {question[answer]}")
+                                break
+
+                            peuse()
+                        except ValueError:
+                            print("invalid input please enter (A-B-C-D-I)")
 
 
 
 
-                    break
+
+
+                    
 
 
 
