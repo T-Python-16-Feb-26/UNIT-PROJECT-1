@@ -80,4 +80,4 @@ how items works with questions
 boss fight
 endings
 make it all look good 
-
+    done with the question loop and items and eveything else now all i need to make is the boss fight-endings-work a bit on the style

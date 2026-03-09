@@ -5,7 +5,7 @@
       "id": 1,
       "name": "Scroll of Wisdom",
       "description": "Remove one wrong answer",
-      "price": 1,
+      "price": 2,
       "effect": {
         "type": "remove_option",
         "value": 1
@@ -17,22 +17,22 @@
       "description": "Gain 2 extra gold instantly",
       "price": 1,
       "effect": {
-        "type": "gold",
+        "type": "give_gold",
         "value": 2
       }
     },
     {
       "id": 3,
-      "name": "Luck Charm",
-      "description": "Double the question reward",
+      "name": "Book of Wisdom",
+      "description": "Remove 2 wrong answers",
       "price": 3,
       "effect": {
-        "type": "gold",
+        "type": "remove_option",
         "value": 2
       }
     },
     {
-    "id": "4",
+    "id": 4,
     "name": "Oracle's Whisper",
     "description": "Reveals a cryptic hint about the answer",
     "price": 2,
