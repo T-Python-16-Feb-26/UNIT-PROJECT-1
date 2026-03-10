@@ -1,44 +1,71 @@
-# UNIT-PROJECT-1
+# Tuwaiq Smart Path
 
+## Project Description
+Tuwaiq Smart Path is a simple command-line system designed to help students track their learning progress during the Tuwaiq Academy bootcamp.  
+The system allows students to complete weekly challenges, earn points, and monitor their skill development. Trainers can also view student rankings and performance.
 
-## Based on what you’ve learned until now , create a project of your choosing (impress us with your imagination) . This project must at least satisfy the following minimum requirements :
+## Problem
+Many students find it difficult to track their learning progress or understand their current skill level during intensive programming bootcamps. Trainers also need an easy way to monitor student performance.
 
-- Must be interactive on CLI.
-- Use your coding skills in Python accurately.
-- Organize Your Code into modules & (or packages)
-- Use git & Github to track changes in your code.
+## Solution
+This project provides a simple platform where students can:
+- Log in to the system
+- Complete weekly challenges
+- Earn points
+- View their ranking
+- Generate performance reports
 
-## Example Project :  An online Grocery Store :
+Trainers can also monitor student progress and view the leaderboard.
 
-#### Overview : An online store that sells fruits to customers. This online store has 2 main users. The customer and the manager of the store . Each one of them should be able to do the following tasks for the store to function properly . 
+## Features
+- User authentication (Student / Trainer)
+- Weekly programming challenges
+- Leaderboard ranking system
+- Student dashboard to view skills progress
+- Generate reports for students
 
-### Features & User Stories
-#### As a customer I should be able to do the following :
-- Browse  Products . 
-- View the product info (summary, specs, price, quantity , etc.)
-- Search for Products.
-- Get recommendations for my next purchase based on my purchase history.
-- Add Products to the shopping cart .
-- Remove a product from the shopping cart.
-- List the products in my shopping cart. 
-- Continue to checkout . 
-- Fill in my address for delivery.
-- Get receipt of my purchases.
-- Check delivery status . 
+## Technologies Used
+- Python
+- JSON (for data storage)
+- Plotly (for dashboard visualization)
+- FPDF (for generating reports)
 
+## Project Structure
 
+TUWAIT_SMART_PATH
+│
+├── main.py
+├── students.json
+└── core
+  ├── auth.py
+  ├── challenges.py
+  ├── leaderboard.py
+  ├── reports.py
+  └── dashboard.py
 
-#### Usage :
- Explain to the user how to use your project . 
- for example:
- - type in search product_name to search for a product.
- - type in list_products to show all the products in the grocery.
- - type in show product_name to get information about this product.
- - type in buy product_name to buy the product . 
- - and so on...
+## How to Run the Project
 
+1. Create a virtual environment
 
-### For your project. Edit this README.md file to include your own project name,  overview, user stories, and usage. 
+python -m venv venv
 
-### NOTE: before submitting the final project, please do the following command:
-`pip freeze > requirements.txt` to enable use to know & use the packages used in your project.
+2. Activate the virtual environment
+
+venv\Scripts\activate
+
+3. Install required libraries
+
+pip install matplotlib plotly fpdf
+
+4. Run the project
+
+python main.py
+
+## Future Improvements
+- Add graphical user interface (GUI)
+- Connect to a real database instead of JSON
+- Add more challenges and skill tracking features
+
+## Author
+Developed as part of the Tuwaiq Academy training program.
+
