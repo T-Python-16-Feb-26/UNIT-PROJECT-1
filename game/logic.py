@@ -25,8 +25,15 @@ class Game():
 # creating a character with a name and saving the genre
     def character_creation(self):
         clear_screen()
-
-        name = input("please enter your name: ")
+        while True:
+            name = input("please enter your name: ").strip()
+            if not name:
+                print("Name can not be empty. Please enter a valid name ")
+                continue
+            if len(name) > 15:
+                print("Name cant be more then 15 character ")
+                continue
+            break
 
         genre = self.genre_select()
 
@@ -61,7 +68,7 @@ class Game():
         print(f"you have {self.player.gold} gold")
         # this asks the user to choose if they want to shop for items or no
         while True:
-            enter_shop =input("would you like to go inside the shop? (y/n)")
+            enter_shop =input("would you like to go inside the shop? (y/n): ")
             if enter_shop.lower() == "y":
                 Shop().start_shop(self.player)
                 break
@@ -75,9 +82,7 @@ class Game():
 # starting the loop (goes 3 times in a row)
     def questions_loop(self):
         self.world = World(self.player)
-        ########## this is for debug 
-        self.player.question_round += 3
-        ###########
+       
         while self.player.question_round < 3:
             clear_screen()
             location = self.world.random_location()
@@ -88,12 +93,12 @@ class Game():
             # or take the question 
             print(f"on your way you see a {location}, the risk of going in might outwaight the reword")
             while True:
-                skip_location = input("do you got in or try to find another way around (y/n)")
+                skip_location = input("do you got in or try to find another way around (y/n): ")
                 if skip_location.lower() == "y":
                     print(f"you enter a {location}")
                     peuse()
-                    print(f"{monster["flavor"]}")
-                    print(f"a {monster["name"]} appears!!")
+                    print(f"{monster['flavor']}")
+                    print(f"a {monster['name']} appears!!")
                     print("to defeat the monster you have to answer his question")
                     peuse()
                     current_win_score = self.player.win_score
@@ -130,14 +135,46 @@ class Game():
         print("you must answer three questions, the number of correct answers will count to the your ending")
         peuse()
         clear_screen()
-
+        # this is to track the user correct answers
+        current_win_score = self.player.win_score
         #this diplays the question of the boss 3 times in a row
         for i in range(3):
-            Fight(self.player).start()
-            i += 1
 
+            Fight(self.player).start()
             
+
+        ending = self.player.win_score - current_win_score
+
+        if ending == 3:
+            print("You were able to kill the fiend and return to the kingdom with its head.")
+            print("After collecting the reward, you are celebrated as a hero and the kingdom lives in peace ever after.")
+            print("Happy ending!!")
+
+        elif ending == 2:
+            print("You were able to kill the fiend, but you couldn't collect the proof.")
+            print("Returning to the kingdom without the reward, you feel at peace knowing the monster will never attack the people again.")
+            print("Good ending!!")
+
+        elif ending == 1:
+            print("With your last breath, you strike the fiend with a powerful blow.")
+            print("You lie beside the fiend's corpse, waiting for the light to fade from your eyes.")
+            print("Your final thought is that no one will ever know the good you did, but at least they will live another day.")
+            print("Bad ending!!")
+
+        elif ending == 0:
+            print("You never knew how strong the fiend truly was, yet you tried to fight it.")
+            print("The creature quickly shows you how weak and small human strength is compared to its power.")
+            print("Disappointed, the fiend strikes you down where you stand, leaving nothing behind to recognize.")
+            print("You are forgotten by history, and soon the people of the kingdom will face the same fate.")
+            print("Worst ending!!")
+
+        
+        
+        print("Thank you for playing.")
+
         peuse()
+        
+
         
         
 

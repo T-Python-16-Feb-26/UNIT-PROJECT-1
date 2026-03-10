@@ -15,18 +15,32 @@ class Shop():
         for i, item in enumerate(items, 1):
             print(f"{i} - {item['name']} - {item['description']} - price: {item['price']} gold")
 
-        buy_choice = input("please select an item to buy (1-3) or 0 to exit the shop: ")
-        if buy_choice == "0":
+
+        # input validation
+        while True:
+            buy_choice = input("please select an item to buy (1-3) or 0 to exit the shop: ").strip()
+
+            if not buy_choice.isdigit():
+                print("invalid input, please enter a number")
+                continue
+            buy_choice = int(buy_choice)
+            
+            if buy_choice < 0 or buy_choice > 3:
+                print("invalid number, please enter a number between 0 and 3")
+                continue
+            break
+
+        if buy_choice == 0:
             print("exiting the shop")
             return
         
-        buy_choice = int(buy_choice) -1
+        buy_choice -= 1
         if player.gold >= items[buy_choice]['price']:
             player.gold -= items[buy_choice]['price']
             player.inventory.append(items[buy_choice])
             print(f"{items[buy_choice]['name']} had been added to your inventory")
         else:
-            print("you dont have enough gold to buy this item")
+            print("You don't have enough gold to buy this item")
 
         #this is just for testing if items is containd in inventory
         #nvm i like how it looks so im keeping it ^^

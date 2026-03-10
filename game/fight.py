@@ -25,8 +25,8 @@ class Fight:
         while True:
             try:
 
-                player_answer = input("choose the write answer (A-B-C-D), or I to access yout inventory: ")
-                player_answer = player_answer.upper()
+                player_answer = input("choose the right answer (A-B-C-D), or I to access yout inventory: ").strip().upper()
+                
 
                 if player_answer not in ["A","B","C","D","I"]:
                     raise ValueError
@@ -65,11 +65,17 @@ class Fight:
 
         while True:
             try:
-                item_use = int(input("enter the item number to use it or 9 to exit inventory")) - 1
-
-                if item_use == 8:
+                item_use = input("Enter item number to use it or 9 to exit inventory: ")
+                
+                if item_use == "9":
                     clear_screen()
                     break
+
+                item_use = int(item_use) - 1
+
+                if item_use < 0:
+                    print("invalid number")
+
 
                 if item_use >= 0 and item_use < len(self.player.inventory):
                     clear_screen()

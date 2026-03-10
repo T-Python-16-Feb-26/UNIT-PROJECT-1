@@ -9,9 +9,17 @@ class Question():
 
 # this takes questions with the same genre the pleyer choose then store it in a list and return 1 of them at random
     def get_question(self, player):
-        for q in self.question:
-            if q["genre"] == player.genre and q not in player.question_list:
-                player.question_list.append(q)
+        available_questions = [
+            q for q in self.question
+            if q["genre"] == player.genre and q not in player.question_list
+                    
+        ]
+        if not available_questions:
+            return None
+        
+        question = random.choice(available_questions)
+
+        player.question_list.append(question)
         
 
-        return random.choice(player.question_list)
+        return question

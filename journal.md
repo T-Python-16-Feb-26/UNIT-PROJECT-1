@@ -84,3 +84,5 @@ make it all look good
 for the boss fight i want to reuse the function in fight but i already put there if the user has the correct answer it adds gold, which is not that useful in the boss fight since we wont visit the shop again
 insted i will replace the money modifire with a value stored in player, if it increased it will add gold in the mid-game
 if it increased in the boss fight it will add to the ending modifire
+done with boss and endings now working on validating user input
+
