@@ -17,7 +17,7 @@ def remove_option(player, question, value):
 
 # this is used for Golden Coin item
 def give_gold(player, question, value):
-    player.gold += value
+    player.add_gold(value)
     print(f"you gaind {value} gold")
 # this is used for Oracle's Whisper item
 def give_hint(player, question, value):

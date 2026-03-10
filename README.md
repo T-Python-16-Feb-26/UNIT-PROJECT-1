@@ -1,44 +1,62 @@
-# UNIT-PROJECT-1
+Adventure Quiz Game
 
+Overview
+--------
+This is a CLI-based adventure game where the player explores a world filled with monsters, shops, and challenges. The game combines trivia questions with a turn-based adventure. The player creates a character, chooses a genre of questions, and navigates through different locations to defeat monsters and eventually face a boss. Players can collect items, gain gold, and make strategic choices that affect the outcome of the game.
 
-## Based on what you’ve learned until now , create a project of your choosing (impress us with your imagination) . This project must at least satisfy the following minimum requirements :
+Features & User Stories
+----------------------
+As a player, I should be able to:
 
-- Must be interactive on CLI.
-- Use your coding skills in Python accurately.
-- Organize Your Code into modules & (or packages)
-- Use git & Github to track changes in your code.
+- Create a character with a name and select a question genre.
+- Navigate through different locations in the game world.
+- Encounter monsters and answer genre-based trivia questions to defeat them.
+- Skip or engage in risky locations.
+- Collect gold and items by answering questions correctly.
+- Access an inventory to use items like hints, gold boosters, or to remove wrong answers.
+- Visit shops to buy items with gold.
+- Face a final boss and answer multiple questions to determine the ending.
+- Experience multiple endings based on performance in the boss fight.
+- Pause and read prompts with clear CLI interface enhanced by colored text for better immersion.
 
-## Example Project :  An online Grocery Store :
+Usage
+-----
+After cloning the project, you can start the game in your terminal:
 
-#### Overview : An online store that sells fruits to customers. This online store has 2 main users. The customer and the manager of the store . Each one of them should be able to do the following tasks for the store to function properly . 
+python main.py
 
-### Features & User Stories
-#### As a customer I should be able to do the following :
-- Browse  Products . 
-- View the product info (summary, specs, price, quantity , etc.)
-- Search for Products.
-- Get recommendations for my next purchase based on my purchase history.
-- Add Products to the shopping cart .
-- Remove a product from the shopping cart.
-- List the products in my shopping cart. 
-- Continue to checkout . 
-- Fill in my address for delivery.
-- Get receipt of my purchases.
-- Check delivery status . 
+Gameplay Commands / Choices:
 
+- Character Creation:
+  - Type your character name (max 15 characters).
+  - Select your question genre by entering the number corresponding to your choice.
 
+- Exploring Locations:
+  - When a location appears, choose:
+    - 'y' → Enter the location and face the monster/question.
+    - 'n' → Avoid the location and continue your journey.
 
-#### Usage :
- Explain to the user how to use your project . 
- for example:
- - type in search product_name to search for a product.
- - type in list_products to show all the products in the grocery.
- - type in show product_name to get information about this product.
- - type in buy product_name to buy the product . 
- - and so on...
+- Answering Questions:
+  - Choose an answer by typing 'A', 'B', 'C', or 'D'.
+  - Type 'I' to open your inventory and use items before answering.
 
+- Inventory Management:
+  - When in the inventory, type the item number to use it.
+  - Type '9' to exit the inventory.
 
-### For your project. Edit this README.md file to include your own project name,  overview, user stories, and usage. 
+- Shopping:
+  - Type the item number to purchase an item from the shop.
+  - Type '0' to exit the shop.
 
-### NOTE: before submitting the final project, please do the following command:
-`pip freeze > requirements.txt` to enable use to know & use the packages used in your project.
+- Boss Fight:
+  - Answer three questions to defeat the final boss.
+  - The number of correct answers affects the ending of your adventure.
+
+Additional Notes
+----------------
+- The game uses Python 3 with the following libraries:
+  - colorama → For colorful CLI output.
+  - rich → Optional for enhanced text formatting.
+- Data for locations, monsters, questions, and items are stored in JSON files under the 'data/' directory.
+- The game is fully text-based, and all interactions occur via the CLI.
+

@@ -36,7 +36,7 @@ class Shop():
         
         buy_choice -= 1
         if player.gold >= items[buy_choice]['price']:
-            player.gold -= items[buy_choice]['price']
+            player.spend_gold(items[buy_choice]['price'])
             player.inventory.append(items[buy_choice])
             print(f"{items[buy_choice]['name']} had been added to your inventory")
         else:

@@ -25,7 +25,7 @@ class Fight:
         while True:
             try:
 
-                player_answer = input("choose the right answer (A-B-C-D), or I to access yout inventory: ").strip().upper()
+                player_answer = input("choose the right answer (A-B-C-D), or I to access your inventory: ").strip().upper()
                 
 
                 if player_answer not in ["A","B","C","D","I"]:
