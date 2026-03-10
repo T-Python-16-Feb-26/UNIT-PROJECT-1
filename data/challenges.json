@@ -1,0 +1,85 @@
+ {
+ "challenges": [ 
+
+        {
+            "id": "wc_001",
+            "title": "Python Basics Challenge",
+            "description": "Write a program that calculates the sum of a list using list comprehension",
+            "difficulty": "Easy",
+            "points": 50,
+            "category": "Python",
+            "week": 1,
+            "active": true
+        },
+        {
+            "id": "wc_002",
+            "title": "Algorithms Challenge",
+            "description": "Implement Bubble Sort from scratch without using sort()",
+            "difficulty": "Medium",
+            "points": 100,
+            "category": "Algorithms",
+            "week": 2,
+            "active": true
+        },
+        {
+            "id": "wc_003",
+            "title": "Database Challenge",
+            "description": "Create a SQLite database, insert 5 records, and retrieve them",
+            "difficulty": "Medium",
+            "points": 120,
+            "category": "Database",
+            "week": 3,
+            "active": true
+        },
+        {
+            "id": "wc_004",
+            "title": "API Challenge",
+            "description": "Use the requests library to fetch data from a public API and display it formatted",
+            "difficulty": "Advanced",
+            "points": 150,
+            "category": "Web",
+            "week": 4,
+            "active": true
+        },
+        {
+            "id": "wc_005",
+            "title": "OOP Challenge",
+            "description": "Build a simple bank system using Object-Oriented Programming principles",
+            "difficulty": "Advanced",
+            "points": 200,
+            "category": "Python",
+            "week": 5,
+            "active": true
+        },
+        {
+            "id": "wc_006",
+            "title": "File Handling Challenge",
+            "description": "Read a text file, count word frequency, and write the results to a new file",
+            "difficulty": "Easy",
+            "points": 60,
+            "category": "Python",
+            "week": 6,
+            "active": true
+        },
+        {
+            "id": "wc_007",
+            "title": "Data Structures Challenge",
+            "description": "Implement a Stack and a Queue class from scratch using Python lists",
+            "difficulty": "Medium",
+            "points": 110,
+            "category": "Algorithms",
+            "week": 7,
+            "active": true
+        },
+        {
+            "id": "wc_008",
+            "title": "Web Scraping Challenge",
+            "description": "Use BeautifulSoup to scrape a webpage and extract all headings and links",
+            "difficulty": "Advanced",
+            "points": 180,
+            "category": "Web",
+            "week": 8,
+            "active": true
+        }
+    ]
+}

@@ -4,6 +4,8 @@ from core.reports import generate_report
 from core.leaderboard import show_leaderboard
 from core.dashboard import show_dashboard
 from core.admin import manage_students
+from core.weekly_challenges import weekly_challenges_menu
+
 
 
 def main():
@@ -29,7 +31,7 @@ def main():
                 choice = input("Choose option: ").strip()
 
                 if choice == "1":
-                    show_challenge(username)
+                     weekly_challenges_menu(username)
                 elif choice == "2":
                     generate_report(username)
                 elif choice == "3":

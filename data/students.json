@@ -2,7 +2,7 @@
   "users": {
     "Atheer": {
       "id": "S1001",
-      "email": "atheer@example.com",
+      "email": "",
       "role": "Student",
       "password": "Atheer123",
       "points": 60,

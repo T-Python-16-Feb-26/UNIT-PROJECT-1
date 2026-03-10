@@ -23,7 +23,8 @@ def generate_report(student_name):
 
     try:
         with open(DATA_FILE, "r") as file:
-            students = json.load(file)
+            data = json.load(file)
+            students = data["users"]
 
     except:
         print("Error reading student data")
@@ -62,7 +63,7 @@ def generate_report(student_name):
                 pdf.add_page()
 
                 # Add logo
-                pdf.image("assets/logo.png", x=10, y=8, w=30)
+                #pdf.image("assets/logo.png", x=10, y=8, w=30)
 
                 pdf.set_font("Arial", size=16)
                 pdf.cell(200, 10, "Student Progress Report", ln=True, align="C")
