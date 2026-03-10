@@ -1,0 +1,64 @@
+ {
+  "users": {
+    "Atheer": {
+      "id": "S1001",
+      "email": "atheer@example.com",
+      "role": "Student",
+      "password": "Atheer123",
+      "points": 60,
+      "skills": {
+        "Python": 85,
+        "Problem Solving": 80,
+        "Projects": 75,
+        "Teamwork": 90
+      }
+    },
+    "Ali": {
+      "id": "S1002",
+      "email": "ali@example.com",
+      "role": "Student",
+      "password": "Ali123",
+      "points": 50,
+      "skills": {
+        "Python": 70,
+        "Problem Solving": 65,
+        "Projects": 60,
+        "Teamwork": 75
+      }
+    },
+    "Sara": {
+      "id": "S1003",
+      "email": "sara@example.com",
+      "role": "Student",
+      "password": "Sara123",
+      "points": 45,
+      "skills": {
+        "Python": 68,
+        "Problem Solving": 72,
+        "Projects": 64,
+        "Teamwork": 70
+      }
+    },
+    "Fahad": {
+      "id": "S1004",
+      "email": "fahad@example.com",
+      "role": "Student",
+      "password": "Fahad123",
+      "points": 40,
+      "skills": {
+        "Python": 60,
+        "Problem Solving": 55,
+        "Projects": 58,
+        "Teamwork": 65
+      }
+    },
+    "Mona": {
+      "id": "T2001",
+      "email": "mona.trainer@example.com",
+      "role": "Trainer",
+      "password": "Mona123",
+      "points": 0,
+      "skills": {}
+    }
+  }
+}
