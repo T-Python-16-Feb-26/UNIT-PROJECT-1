@@ -1,4 +1,4 @@
-from colorama import init, Fore
+from colorama import *
 init(autoreset=True)
 
 from quran.surah import Quran
@@ -18,7 +18,7 @@ def main():
 
         print("1. Student")
         print("2. Teacher")
-        print("3. Exit")
+        print(Fore.RED + "3. Exit")
 
         user = input("Select user: ")
 
@@ -54,10 +54,13 @@ def main():
                     quran.show_surah(s)
 
                 elif choice == "3":
+                    quran.list_surahs()
+                    
                     s = input("Surah number: ")
                     start = int(input("From ayah: "))
                     end = int(input("To ayah: "))
                     student.mark_verse(s, start, end)
+                    
 
                 elif choice == "4":
                     tracker.show_progress()
