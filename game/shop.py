@@ -5,7 +5,7 @@ from .items import Items
 class Shop():
     def __init__(self):
         self.items = Items()
-
+# this display items for the user to buy then store it in user inventory
     def start_shop(self, player):
 
         print("welcome to the shop")
@@ -42,8 +42,7 @@ class Shop():
         else:
             print("You don't have enough gold to buy this item")
 
-        #this is just for testing if items is containd in inventory
-        #nvm i like how it looks so im keeping it ^^
+        # this display the inventory for the user
         print(f"your gold: {player.gold}")
         print("your inventory: ")
         for i,item in enumerate(player.inventory):

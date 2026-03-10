@@ -8,7 +8,6 @@ from .fight import Fight
 class Game():
     def __init__(self):
         self.player = None
-        self.game_over = False
         self.world = None
 
 # game start
@@ -39,8 +38,8 @@ class Game():
 
         self.player = Player(name, genre)
 
-
-    def genre_select(self):
+# this is to selecet the question genre
+    def genre_select(self) -> str:
         clear_screen()
 
         for i, genre in enumerate(QUESTION_GENRE):
@@ -142,7 +141,7 @@ class Game():
 
             Fight(self.player).start()
             
-
+# this check the user answers count then display an ending 
         ending = self.player.win_score - current_win_score
 
         if ending == 3:

@@ -1,4 +1,6 @@
 import random
+
+# this is used for Scroll of Wisdom/Book of Wisdom items
 def remove_option(player, question, value):
     correct = question["answer"]
     letters = ["A","B","C","D"]
@@ -13,11 +15,11 @@ def remove_option(player, question, value):
 
     print("a wrong answer has been removed")
 
-
+# this is used for Golden Coin item
 def give_gold(player, question, value):
     player.gold += value
     print(f"you gaind {value} gold")
-
+# this is used for Oracle's Whisper item
 def give_hint(player, question, value):
     print(f"this is the hint: {question['hint']}")
 

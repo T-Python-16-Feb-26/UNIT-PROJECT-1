@@ -52,7 +52,7 @@ class Fight:
             except ValueError:
                 print("invalid input please answer with (A-B-C-D-I)")
 
-    
+    # this allow the user to use items to help with the question
     def open_inventory(self, question):
         if not self.player.inventory:
             clear_screen()

@@ -7,6 +7,6 @@ class Items():
             data = json.load(f)
             self.items = data["items"]
 
-
+    # this load 3 random items from the items json 
     def get_3_random_items(self, count=3):
         return random.sample(self.items, count)
