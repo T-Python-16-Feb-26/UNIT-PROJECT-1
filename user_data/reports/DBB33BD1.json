@@ -1,0 +1,17 @@
+{
+    "report_id": "DBB33BD1",
+    "username": "gggg",
+    "date": "2026-03-10",
+    "filename": "blood_test_report_simulated.pdf",
+    "values": {
+        "hemoglobin": 11.2,
+        "wbc": 6.4,
+        "platelets": 250.0,
+        "glucose": 92.0,
+        "total_cholesterol": 205.0,
+        "vitamin_d": 18.0,
+        "iron": 45.0,
+        "alt": 28.0,
+        "ast": 24.0
+    }
+}
