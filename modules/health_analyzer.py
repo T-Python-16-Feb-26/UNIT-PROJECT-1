@@ -29,7 +29,7 @@ class TestResult:
 
 
 def _sanity_check(key, value):
-    """نتحقق إن القيمة منطقية طبياً وما هي خطأ من الـ OCR."""
+    """نتحقق إن القيمة منطقية طبياً وما هي خطأ من الالـ OCR."""
     limits = _VALUE_SANITY.get(key)
     if not limits:
         return True
@@ -40,13 +40,16 @@ def _sanity_check(key, value):
 def _classify(value, low, high):
     """
     نصنّف القيمة إلى: طبيعي، منخفض، مرتفع، أو حرج.
-    اعتبرت القيمة حرجة إذا تجاوزت نصف النطاق الطبيعي.
+
     """
     if low is None or high is None:
         return "normal"
 
     span = high - low
-    crit = span * 0.5
+
+  
+    # يعني القيمة تُعتبر حرجة فقط إذا تجاوزت النطاق  
+    crit = span
 
     if value < low - crit:
         return "critical_low"
@@ -109,6 +112,5 @@ def run_analysis(values, gender, age_group):
 
     if unknown_tests:
         from utils.colors import dim, yellow
-        print(f"\n  {dim('ℹ تحاليل غير معروفة في التقرير:')} {yellow(', '.join(unknown_tests))}")
-
+        print(f"\n  {dim('ℹ unrecognized tests in report')} {yellow(', '.join(unknown_tests))}") # كنت ابغا اسوي المشروع بالعربي!
     return results

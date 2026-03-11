@@ -30,8 +30,8 @@ def check_gender(value):
     return result
 
 def check_name(value):
-    """تنظيف الاسم من المسافات الزائدة وتوحيد الأحرف"""
-    # "  sArAh  aHMED " -> "Sarah Ahmed"
+   
+ 
     value = " ".join(value.split())
     if not value:
         raise ValueError("Name cannot be empty.")

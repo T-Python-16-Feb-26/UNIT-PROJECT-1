@@ -4,7 +4,7 @@ from utils.colors import yellow, dim, red
 
 
 def timer(func):
-    """ديكوريتور يقيس وقت تنفيذ الدالة ويطبعه."""
+    
     @functools.wraps(func)
     def wrapper(*args, **kwargs):
         start  = time.perf_counter()
@@ -38,10 +38,7 @@ def retry(times=2):
 
 
 def require_login(func):
-    """
-    ديكوريتور يتحقق إن المستخدم مسجّل دخول قبل تشغيل الدالة.
-    إذا ما في مستخدم يطبع رسالة خطأ ويوقف التنفيذ.
-    """
+   
     @functools.wraps(func)
     def wrapper(*args, **kwargs):
         user = args[0] if args else None

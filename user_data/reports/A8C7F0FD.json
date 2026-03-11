@@ -1,0 +1,27 @@
+{
+    "report_id": "A8C7F0FD",
+    "username": "sharifah",
+    "date": "2026-03-11",
+    "filename": "1763037777_eexCjTdYhCon.pdf",
+    "values": {
+        "uric_acid": 276.0,
+        "glucose": 5.1,
+        "urea": 3.7,
+        "iron": 18.0,
+        "total_cholesterol": 5.06,
+        "ldl": 2.61,
+        "ast": 16.0,
+        "alp": 87.0,
+        "alt": 7.0,
+        "hdl": 2.19,
+        "ferritin": 5.25,
+        "tsh": 16.18,
+        "vitamin_d": 274.0,
+        "vitamin_b12": 274.0,
+        "wbc": 3.66,
+        "platelets": 303.0,
+        "rdw": 12.2,
+        "mcv": 87.4,
+        "hemoglobin": 12.2
+    }
+}

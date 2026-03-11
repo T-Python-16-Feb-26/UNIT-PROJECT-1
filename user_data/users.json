@@ -1,46 +1,30 @@
 {
-    "saad": {
-        "name": "Saad",
-        "age": 22,
+    "zozi": {
+        "name": "Zozi",
+        "age": 30,
         "gender": "male",
-        "username": "saad",
-        "password_hash": "32236f8810fb0427d7ea697bbc7b7ed40ad3e867ca7acee809442774c7d1dbea",
+        "username": "zozi",
+        "password_hash": "0b0572f61d4bd233ad75dd2942c8012c0818876e8fc0771ca73937f67f41a146",
         "report_ids": [
-            "6692DFA8",
-            "81B4EC89",
-            "54CEF788",
-            "BFFDEFC1",
-            "CBCE5E76"
+            "5641633C"
         ]
     },
-    "sara": {
-        "name": "Sara",
+    "sharifah": {
+        "name": "Sharifah",
         "age": 22,
         "gender": "female",
-        "username": "sara",
-        "password_hash": "3a6d64c24cf80b69ccda37650406467e8266667b50cfd0b984beb3651b129ed7",
+        "username": "sharifah",
+        "password_hash": "03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4",
         "report_ids": [
-            "7EAD3FAF"
+            "A8C7F0FD"
         ]
     },
-    "sara1": {
-        "name": "Sara",
-        "age": 22,
+    "fouad": {
+        "name": "Fouad",
+        "age": 44,
         "gender": "male",
-        "username": "sara1",
-        "password_hash": "3b2c104f3ee588aecf75d0cba9a96b174647350047bf260266296c9e657bbf80",
-        "report_ids": [
-            "053C7689"
-        ]
-    },
-    "gggg": {
-        "name": "Gggg",
-        "age": 55,
-        "gender": "male",
-        "username": "gggg",
-        "password_hash": "45d25abffe8c792d74d30346429b5bc244b815eeb378a9c38395f7a466cf6894",
-        "report_ids": [
-            "DBB33BD1"
-        ]
+        "username": "fouad",
+        "password_hash": "819c22a313bed68ef31ade1722d11b387d6f5070445195834a67053b89237c70",
+        "report_ids": []
     }
 }

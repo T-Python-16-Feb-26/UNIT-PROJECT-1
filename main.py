@@ -6,13 +6,11 @@ import sys
 import getpass
 
 if os.name == 'nt':
-    os.system('')
-
-try:
-    import colorama
-    colorama.init(autoreset=True)
-except ImportError:
-    pass
+    try:
+        import colorama
+        colorama.init(autoreset=True)
+    except ImportError:
+        pass
 
 from models.user              import User
 from models.report            import Report
