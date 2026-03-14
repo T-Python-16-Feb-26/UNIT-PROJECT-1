@@ -49,7 +49,7 @@ def register() -> Optional[User]:
 
     for user in data["users"]:
         if user["username"] == username:
-            print (Fore.YELLOW+ "Username already exists!" + Style.RESET_ALL)
+            print (Fore.LIGHTYELLOW_EX+ "Username already exists!" + Style.RESET_ALL)
             return
     new_user = {
         "username": username,
@@ -65,7 +65,7 @@ def register() -> Optional[User]:
     data["users"].append(new_user)###################################################################
     save_user(data)
 
-    print (Fore.GREEN + "Account Created Successfully! "+ Style.RESET_ALL)
+    print (Fore.LIGHTGREEN_EX + "Account Created Successfully! "+ Style.RESET_ALL)
 
 def login() -> Optional[User]:
     data = load_users()
@@ -75,8 +75,8 @@ def login() -> Optional[User]:
 
     for user in data["users"]:
         if user["username"] == username and user["password"] == password:
-            print (Fore.GREEN + "Login Susseccful!" + Style.RESET_ALL)
+            print (Fore.LIGHTGREEN_EX + "Login Susseccful!" + Style.RESET_ALL)
             return User(username, user["role"])
         
-    print(Fore.RED + "Invalid credential!" + Style.RESET_ALL)
+    print(Fore.LIGHTRED_EX + "Invalid credential!" + Style.RESET_ALL)
     return None

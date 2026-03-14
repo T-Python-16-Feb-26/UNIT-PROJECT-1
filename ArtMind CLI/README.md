@@ -2,6 +2,7 @@ Project name: ArtMind CLI
 Overview:
 ArtMind CLI is a Python command-line application that allows users to practice artistic evaluation through interactive sessions. It tracks their performance in areas like lighting, proportion, and satisfaction, then generates reports showing progress, strengths, and weaknesses.
 ————————————————————————————————
+
 Features:
 
 - User registration and login system
@@ -15,6 +16,7 @@ Features:
 - Session reports and statistics
 - Admin mood for system monitoring
   ————————————————————————————————
+
   User stories:
   As a user:
   I want to create an account so that I can track my drawing progress
@@ -26,6 +28,7 @@ Features:
   I want to earn point and upgrade my membership level to stay motivated
   I want to view my drawing history and the progress overtime
   ————————————————————————————————
+
   As an admin:
   As an admin, I want to view all users so that I can monitor registered accounts.
   As an admin, I want to view the number of sessions for each user so that I can track user activity.
@@ -34,6 +37,7 @@ Features:
   As an admin, I want to identify the best user with the most sessions so that I can recognize the most active user.
   As an admin, I want to exit to the main menu so that I can return to the main system interface.
   ————————————————————————————————
+
   Usage:
 
 1. Run the program from the terminal ( paython main.py)
@@ -51,6 +55,7 @@ Features:
    -Draw based on the idea or more suggestion
    -Rate your drawing at the end
 4. EARN 10 points pear session and unblock higher membership levels:
+   c
 
 - Bronze
   -Silver

@@ -1,40 +1,16 @@
 import json
 import os
+from datetime import datetime
 from colorama import Fore
-from session_manager import count_down, get_rating
+from session_manager import count_down, get_rating, load_users
 from user_manager import save_user_mood, add_points
-
+from level_system import save_users
+from datetime import datetime
 
 
 BASE_DIR = os.path.dirname(__file__)
 USER_MOOD = os.path.join(BASE_DIR, "moods.json")
-"""
-def start_session2(username):
-    try:
-     duration = int(input(Fore.WHITE+ "Enter session duration: "))##########################################
-    except ValueError:
-                print(Fore.RED+"Invalid input... Default 1 mintue.")
-                mintues = 1
 
-    print ("\nChoose time unit: ")
-    print ("1. seconds")
-    print ("2. Mintues")
-    print ("3. hours")
-
-    choice = input("choose: ")
-    if choice == "1":
-                       # hours = int(input("Enter number of hours: "))
-                        mintues = duration /60
-    elif choice == "2":
-                       # mintues = int(input("Enter number of mintues: "))
-                        mintues = duration
-    elif choice == "3":
-                      #  seconds = int(input("Enter number of seconds: "))
-                       mintues = duration *60
-    else:
-                        print ("Invalid choice") 
-    count_down(int(mintues))   
-"""
 def mood_drawing_session(username):
 
     print("\n Mood Based Drawing")
@@ -82,4 +58,20 @@ def mood_drawing_session(username):
     proportion = get_rating("Proportion")
     satisfaction = get_rating("Satisfaction")
     add_points(username)
+    print(Fore.LIGHTGREEN_EX+" You earned +10 points! ")
+
+    users = load_users()
+
+    for user in users["users"]:
+        if user ["username"] == username:
+            session_data = {
+                "date": str(datetime.now()),
+                "mood": selected_mood,
+                "lighting_score": lighting,
+                "proportion_score": proportion,
+                "satisfaction": satisfaction,
+                "duration": minutes
+            }
+            user["sessions"].append(session_data)
+    save_users(users)
 

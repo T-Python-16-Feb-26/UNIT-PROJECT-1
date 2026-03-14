@@ -28,7 +28,7 @@ def add_points(username):  #نظام النقاط كلما زادت الجلسا
 
         if user["username"] == username:
 
-            user["points"] += 10
+            user["points"] = user.get("points", 0) + 10
 
             points = user["points"]
 

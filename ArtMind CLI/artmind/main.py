@@ -37,8 +37,8 @@ def save_user_mood(username, mood):
 
 def start_session_menu(username):
     while True:
-        print(Fore.WHITE+"\n--- Start Drawing Session --- ")
-        print("1. Drawing with generated idea")
+        print(Fore.LIGHTGREEN_EX+"\n--- Start Drawing Session --- ")
+        print(Fore.WHITE+"1. Drawing with generated idea")
         print("2. Drwaing based on today's mood")
         print("3. Back to user menu")
         choice = input("choose: ")
@@ -52,53 +52,55 @@ def start_session_menu(username):
         elif choice == "3":
             break
         else: 
-            print(Fore.RED+"Invalid choice. Try again")
+            print(Fore.LIGHTRED_EX+ "Invalid choice. Try again")
 
 ##################################################################
 
 def admin_menu(): #admin menu
     while True:
 
-        print(Fore.WHITE+"\n====== ArtMind CLI ADMIN ======")
-        print("1. View Users")
-        print("2. View Session Count")
-        print("3. Delete User")
-        print("4. Delete User Sessions")
-        print("5. Best User(Most Sessions)")
-        print("6. Exit to Main Menu")
+        print(Fore.LIGHTYELLOW_EX+"\n----------------- ArtMind CLI ADMIN -----------------")
+        print(Fore.WHITE+"1. View Users Report")
+        print("2. Delete User")
+        print("3. Delete User Sessions")
+        print("4. Best User(Most Sessions)")
+        print("5. Exit to Main Menu")
 
         choice = input("Choose: ")
 
         data = load_users()
 
-        # عرض المستخدمين
+        # الجدول
         if choice == "1":
-            print(Fore.WHITE+"\n--- Users List ---")
-            for user in data["users"]:
-                print("Username:", user["username"], "| Level:", user["level"])
+            print(Fore.LIGHTYELLOW_EX+"\n------------------------------------- Users Report --------------------------------------")
+            print(Fore.LIGHTYELLOW_EX+f"{'Username':<20}{'Level':<20}{'points':<20}{'Membership':<20}{'Sessions:':<20}")
+            print(Fore.LIGHTYELLOW_EX+"-"*89)
 
-        #عرض عدد الجلسات
-        elif choice == "2":
-            print(Fore.WHITE+"\n--- Session Count ---")
             for user in data["users"]:
-                sessions = len(user["sessions"])
-                print(user["username"], "->", sessions, "sessions")
+                username = user["username"]
+                level = user.get("level", "beginner")
+                points = user.get("points", 0)
+                membership = user.get("membership", "beginner")
+                sessions = len(user.get("sessions", []))
+               
+
+                print (Fore.WHITE+f"{username:<18}{level:<23}{points:<23}{membership:<20}{sessions:<23}")
 
         #   حذف مستخدم
-        elif choice == "3":
+        elif choice == "2":
             username = input(Fore.WHITE+"Enter username to delete: ")
 
             for user in data["users"]:
                 if user["username"] == username:
                     data["users"].remove(user)
                     save_users(data)
-                    print(Fore.RED+"User deleted successfully.")
+                    print(Fore.LIGHTRED_EX+"User deleted successfully.")
                     break
             else:
-                print(Fore.CYAN+"User not found.")
+                print(Fore.LIGHTRED_EX+"User not found.")
 
         # حذف جلسات مستخدم
-        elif choice == "4":
+        elif choice == "3":
             username = input(Fore.WHITE+"Enter username: ")
 
             for user in data["users"]:
@@ -110,7 +112,7 @@ def admin_menu(): #admin menu
             else:
                 print(Fore.CYAN+"User not found.")
         #افضل مستخدم
-        elif choice == "5":
+        elif choice == "4":
             best_user = None
             max_sessions = 0
 
@@ -127,17 +129,19 @@ def admin_menu(): #admin menu
             else:
                 print(Fore.CYAN+"No sessions found.")   
         #خروج
-        elif choice == "6":
-            print(Fore.WHITE+"Exiting Admin Menu...")
+        elif choice == "5":
+            print(Fore.LIGHTBLUE_EX+"Exiting Admin Menu...")
             break
 
         else:
-            print(Fore.RED+ "Invalid choice.")
+            print(Fore.LIGHTRED_EX+ "Invalid choice.")
+            
+       
 ################################################################
 def main_menu():  #main menu
     while True:
-        print (Fore.WHITE+"\n====== ArtMind CLI  ======")
-        print ("1. Login")
+        print (Fore.LIGHTMAGENTA_EX+"\n------------------ ArtMind CLI ------------------")
+        print (Fore.WHITE+"1. Login")
         print ("2. Register")
         print ("3. Admin Panel") 
         print ("4. Forget Password") 
@@ -157,17 +161,17 @@ def main_menu():  #main menu
             if password == ADMIN_PASSWORD:
                 admin_menu()
             else:
-                print(Fore.RED+ "Access denied.")
+                print(Fore.LIGHTRED_EX+ "Access denied.")
 
 
         elif choice == "4": #here forget password method
             forgot_password()
 
         elif choice == "5":
-          print ("SEE YOU SOON!")
+          print (Fore.LIGHTRED_EX+"SEE YOU SOON!")
           break  
         else:
-            print (Fore.RED+"Invalid Choice")
+            print (Fore.LIGHTRED_EX+"Invalid Choice")
 #################################################################################
 def user_menu(username: str): #user menu
     while True:
@@ -180,14 +184,14 @@ def user_menu(username: str): #user menu
 
         if choice == "1":
           # start_session(username)
-           start_session_menu(username) 
+          start_session_menu(username) 
         elif choice == "2":
             show_report(username)
         
         elif choice == "3":
             break
         else:
-            print (Fore.RED+"Invalid Choice")
+            print (Fore.LIGHTRED_EX+"Invalid Choice")
 ######################################################
 def forgot_password():
 
@@ -198,7 +202,7 @@ def forgot_password():
             data = json.load(f)
 
     except:
-        print(Fore.RED+"Error loading users.")
+        print(Fore.LIGHTRED_EX+"Error loading users.")
         return
 
     for user in data["users"]:
@@ -219,9 +223,9 @@ def forgot_password():
                 return
 
             else:
-                print(Fore.RED+"Wrong answer.")
+                print(Fore.LIGHTRED_EX+"Wrong answer.")
                 return
 
-    print(Fore.RED+"User not found.")
+    print(Fore.LIGHTRED_EX+"User not found.")
 if __name__ == "__main__":
     main_menu()
